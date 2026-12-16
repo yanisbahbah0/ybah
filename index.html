@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YBAH</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#F6F7F8; --surface:#FFFFFF; --ink:#1B1F24; --muted:#5A6470; --line:#DCE0E4; --accent:#2F4A63; --accent-ink:#FFFFFF;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#14171A; --surface:#1B1F24; --ink:#ECEEF0; --muted:#9AA4AF; --line:#2B3137; --accent:#9DB8D0; --accent-ink:#14171A;
+    color-scheme:dark;
+  }
+}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:1.0625rem;line-height:1.65}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:600;letter-spacing:.14em;text-decoration:none;font-size:1.05rem}
+nav{display:flex;gap:24px}
+nav a{text-decoration:none;color:var(--muted);font-size:.95rem}
+nav a:hover{color:var(--ink)}
+.hero{padding:96px 0 88px}
+.hero h1{font-size:clamp(4rem,16vw,10rem);line-height:.95;letter-spacing:.04em;margin:0 0 32px;font-weight:600}
+.hero p{max-width:34em;font-size:1.25rem;color:var(--muted);margin:0 0 36px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:13px 26px;border-radius:4px;text-decoration:none;font-weight:500}
+.btn:hover{opacity:.9}
+section{padding:80px 0;border-top:1px solid var(--line)}
+h2{font-size:1.9rem;font-weight:600;margin:0 0 28px;letter-spacing:-.01em}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.cols p{margin:0 0 1em;max-width:34em}
+.facts{margin:0;padding:0 0 0 24px;list-style:none;border-left:2px solid var(--accent)}
+.facts li{margin-bottom:18px}
+.facts strong{display:block;font-weight:600}
+.facts span{color:var(--muted);font-size:.95rem}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:28px}
+.card h3{margin:0 0 10px;font-size:1.15rem;font-weight:600}
+.card p{margin:0;color:var(--muted);font-size:1rem}
+.contact-list{margin:0 0 28px;padding:0;list-style:none}
+.contact-list li{margin-bottom:6px}
+.contact-list span{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){
+  nav{gap:16px}
+  nav a{font-size:.88rem}
+  .cols,.services{grid-template-columns:1fr}
+  .hero{padding:64px 0 56px}
+  section{padding:56px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#accueil">YBAH</a>
+    <nav aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#a-propos">À propos</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero" id="accueil">
+    <h1>YBAH</h1>
+    <p>Une approche claire et rigoureuse, pensée pour durer. Nous vous accompagnons de l’idée à sa réalisation.</p>
+    <a class="btn" href="#contact">Nous contacter</a>
+  </div>
+
+  <section id="a-propos">
+    <div class="wrap cols">
+      <div>
+        <h2>À propos</h2>
+        <p>YBAH met l’exigence et la simplicité au service de ses clients. Nous préférons les solutions sobres, bien construites, qui répondent précisément à un besoin.</p>
+        <p>Notre équipe travaille en toute transparence : des objectifs clairs, des délais tenus et un interlocuteur unique du début à la fin.</p>
+      </div>
+      <ul class="facts">
+        <li><strong>Écoute</strong><span>Chaque projet commence par comprendre votre contexte.</span></li>
+        <li><strong>Précision</strong><span>Un travail soigné, sans superflu.</span></li>
+        <li><strong>Suivi</strong><span>Un accompagnement même après la livraison.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>Services</h2>
+      <div class="services">
+        <div class="card"><h3>Conseil</h3><p>Analyse de votre situation et recommandations concrètes pour avancer.</p></div>
+        <div class="card"><h3>Réalisation</h3><p>Conception et mise en œuvre de votre projet, de A à Z.</p></div>
+        <div class="card"><h3>Accompagnement</h3><p>Suivi régulier et ajustements pour garantir la qualité dans le temps.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><span>E-mail :</span> <a href="mailto:contact@ybah.fr">contact@ybah.fr</a></li>
+        <li><span>Téléphone :</span> <a href="tel:+33400000000">04 00 00 00 00</a></li>
+        <li><span>Adresse :</span> 1 rue Exemple, 69000 Lyon</li>
+      </ul>
+      <a class="btn" href="mailto:contact@ybah.fr?subject=Demande%20de%20contact">Envoyer un e-mail</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 YBAH. Tous droits réservés.</div>
+</footer>
+</body>
+</html>
